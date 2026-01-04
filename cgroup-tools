@@ -1,0 +1,7 @@
+cgroup-tools (package name): 
+This is the fundamental package for cgroups management on Ubuntu. It provides the following command-line utilities:
+cgcreate: Create cgroups
+cgdelete: Remove cgroups
+cgset: Set cgroup parameters
+cgexec: Execute commands within a cgroup
+cgclassify: Assign processes to cgroups
